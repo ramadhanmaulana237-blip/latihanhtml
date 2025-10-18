@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website dengan Iframe</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      background-color: lightblue;
+      text-align: center;
+      padding: 20px;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .container {
+      display: flex;
+      height: 80vh;
+    }
+    nav {
+      width: 20%;
+      background-color: #f0f0f0;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    a {
+      display: block;
+      color: blue;
+      text-decoration: none;
+      margin-bottom: 10px;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    main {
+      flex-grow: 1;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    🌐 Selamat Datang di Website Kami 🌐
+  </header>
+
+  <div class="container">
+    <nav>
+      <a href="utama.html" target="isi">HOME</a>
+      <a href="profile.html" target="isi">PROFILE</a>
+      <a href="daftar.html" target="isi">DAFTAR</a>
+    </nav>
+    <main>
+      <iframe name="isi" src="utama.html"></iframe>
+    </main>
+  </div>
+</body>
+</html>
